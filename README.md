@@ -1,2 +1,5 @@
-# placement-job-portal
-Job and application tracker portal-Internship Project 
+# Placement Job Portal 
+## Setup 
+- composer install 
+- php artisan migrate 
+- php artisan serve 
